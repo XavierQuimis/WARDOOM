@@ -901,3 +901,75 @@ footer p {
     margin: 25px 0;
     border-radius: 15px;
 }
+
+/* =====================================
+   BANNER DE HISTORIA
+===================================== */
+
+.banner-historia {
+    position: relative;
+    min-height: 430px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    background: #071a33;
+    border-radius: 18px;
+}
+
+.banner-imagen {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    inset: 0;
+}
+
+.banner-capa {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    padding: 70px 10%;
+    background: linear-gradient(
+        90deg,
+        rgba(0, 15, 40, 0.92),
+        rgba(0, 20, 50, 0.35)
+    );
+    color: #ffffff;
+}
+
+.banner-etiqueta {
+    display: inline-block;
+    margin-bottom: 18px;
+    color: #8bd3ff;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.banner-capa h1 {
+    max-width: 650px;
+    color: #ffffff;
+    font-size: 42px;
+    margin-bottom: 18px;
+}
+
+.banner-capa p {
+    max-width: 600px;
+    color: #ffffff;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.banner-boton {
+    display: inline-block;
+    padding: 13px 24px;
+    background: #1688e8;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.banner-boton:hover {
+    background: #0869bd;
+}
