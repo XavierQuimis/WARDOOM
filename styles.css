@@ -1,0 +1,901 @@
+
+/* =====================================
+   PROYECTO: EVOLUCION DE LA COMPUTADORA
+   DISENO: LIGHT / MODERNO
+===================================== */
+
+/* COLORES PRINCIPALES */
+
+:root {
+    --azul: #2563eb;
+    --azul-oscuro: #17345c;
+    --celeste: #eaf3ff;
+    --blanco: #ffffff;
+    --fondo: #f7f9fc;
+    --texto: #26364f;
+    --gris: #64748b;
+    --borde: #dce5f1;
+}
+
+/* CONFIGURACION GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--fondo);
+    color: var(--texto);
+    line-height: 1.6;
+}
+
+/* =====================================
+   ENCABEZADO Y MENU DE NAVEGACION
+===================================== */
+
+header {
+    width: 100%;
+    min-height: 85px;
+    background-color: var(--blanco);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 7%;
+    border-bottom: 1px solid var(--borde);
+    box-shadow: 0 3px 15px rgba(0,0,0,0.04);
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    color: var(--azul);
+    letter-spacing: 2px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--texto);
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--azul);
+}
+
+
+/* =====================================
+   PORTADA PRINCIPAL - BANNER
+===================================== */
+
+.portada {
+    min-height: 390px;
+    padding: 80px 10%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(0, 15, 40, 0.90),
+            rgba(0, 30, 70, 0.45)
+        ),
+        url("img/evolucion-computadora.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: #ffffff;
+}
+
+.portada h1,
+.portada p {
+    color: #ffffff;
+}
+
+
+.subtitulo {
+    color: var(--azul);
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.portada h1 {
+    max-width: 850px;
+    font-size: 53px;
+    line-height: 1.15;
+    color: var(--azul-oscuro);
+    margin-bottom: 25px;
+}
+
+.portada h1 span {
+    color: var(--azul);
+}
+
+.portada p {
+    max-width: 650px;
+    font-size: 18px;
+    color: var(--gris);
+    margin-bottom: 25px;
+}
+
+/* BOTON PRINCIPAL */
+
+.boton {
+    display: inline-block;
+    padding: 14px 25px;
+    background-color: var(--azul);
+    color: var(--blanco);
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.boton:hover {
+    background-color: var(--azul-oscuro);
+    transform: translateY(-3px);
+}
+
+/* =====================================
+   SECCION DE CONTENIDO
+===================================== */
+
+.informacion {
+    padding: 75px 8%;
+    text-align: center;
+}
+
+.informacion h2 {
+    font-size: 32px;
+    color: var(--azul-oscuro);
+    margin-bottom: 40px;
+}
+
+/* TARJETAS */
+
+.tarjetas {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.tarjetas article {
+    background-color: var(--blanco);
+    padding: 30px 22px;
+    border: 1px solid var(--borde);
+    border-radius: 13px;
+    text-align: left;
+    box-shadow: 0 8px 25px rgba(20,50,90,0.05);
+    transition: 0.3s;
+}
+
+.tarjetas article:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 30px rgba(20,50,90,0.12);
+}
+
+.tarjetas h3 {
+    color: var(--azul-oscuro);
+    font-size: 19px;
+    margin-bottom: 15px;
+}
+
+.tarjetas p {
+    color: var(--gris);
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.tarjetas a {
+    color: var(--azul);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.tarjetas a:hover {
+    text-decoration: underline;
+}
+
+/* =====================================
+   DATOS DEL ESTUDIANTE
+===================================== */
+
+.datos {
+    margin: 30px 8% 75px;
+    padding: 35px;
+    background-color: var(--celeste);
+    border-radius: 15px;
+}
+
+.datos h2 {
+    color: var(--azul-oscuro);
+    margin-bottom: 20px;
+}
+
+.datos p {
+    margin: 10px 0;
+    color: var(--texto);
+}
+
+/* =====================================
+   PIE DE PAGINA
+===================================== */
+
+footer {
+    background-color: var(--azul-oscuro);
+    color: var(--blanco);
+    text-align: center;
+    padding: 30px 15px;
+}
+
+footer p {
+    margin: 5px;
+    font-size: 14px;
+}
+
+/* =====================================
+   ADAPTACION PARA CELULARES Y TABLETS
+===================================== */
+
+@media screen and (max-width: 1000px) {
+
+    header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .tarjetas {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .portada h1 {
+        font-size: 42px;
+    }
+}
+
+@media screen and (max-width: 600px) {
+
+    nav {
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .portada {
+        padding: 70px 7%;
+        min-height: 450px;
+    }
+
+    .portada h1 {
+        font-size: 34px;
+    }
+
+    .portada p {
+        font-size: 16px;
+    }
+
+    .tarjetas {
+        grid-template-columns: 1fr;
+    }
+
+    .informacion {
+        padding: 50px 7%;
+    }
+
+    .datos {
+        margin: 20px 7% 50px;
+        padding: 25px;
+    }
+}
+
+/* =====================================
+   PAGINA 1: HISTORIA Y EVOLUCION
+===================================== */
+
+.encabezado-pagina {
+    padding: 75px 10%;
+    background: linear-gradient(120deg, #eaf3ff, #ffffff);
+    border-bottom: 1px solid var(--borde);
+}
+
+.etiqueta {
+    color: var(--azul);
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.encabezado-pagina h1 {
+    max-width: 850px;
+    margin: 15px 0;
+    color: var(--azul-oscuro);
+    font-size: 43px;
+    line-height: 1.2;
+}
+
+.encabezado-pagina p {
+    max-width: 750px;
+    color: var(--gris);
+    font-size: 17px;
+}
+
+/* INTRODUCCION */
+
+.contenido-historia {
+    padding: 65px 10%;
+    max-width: 1250px;
+    margin: auto;
+}
+
+.contenido-historia h2,
+.titulo-seccion h2 {
+    color: var(--azul-oscuro);
+    font-size: 30px;
+    margin-bottom: 22px;
+}
+
+.contenido-historia p {
+    color: var(--gris);
+    font-size: 16px;
+    margin-bottom: 18px;
+    text-align: justify;
+    max-width: 1000px;
+}
+
+/* ESPACIO PARA IMAGEN */
+
+.imagen-historia {
+    margin-top: 35px;
+    padding: 55px 20px;
+    background: linear-gradient(135deg, #eaf3ff, #d9f2ff);
+    border: 1px dashed #9db9df;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.imagen-icono {
+    font-size: 55px;
+    color: var(--azul);
+}
+
+.imagen-historia h3 {
+    color: var(--azul-oscuro);
+    margin: 10px 0;
+}
+
+.imagen-historia p {
+    text-align: center;
+    margin: auto;
+}
+
+/* GENERACIONES */
+
+.generaciones {
+    background: #ffffff;
+    padding: 75px 10%;
+}
+
+.titulo-seccion {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 50px;
+}
+
+.titulo-seccion p {
+    color: var(--gris);
+}
+
+/* LINEA DE TIEMPO */
+
+.linea-tiempo {
+    max-width: 950px;
+    margin: auto;
+    position: relative;
+}
+
+.linea-tiempo::before {
+    content: "";
+    position: absolute;
+    left: 31px;
+    top: 10px;
+    bottom: 10px;
+    width: 3px;
+    background: #d7e6ff;
+}
+
+.generacion {
+    display: flex;
+    gap: 25px;
+    position: relative;
+    margin-bottom: 35px;
+}
+
+.numero-generacion {
+    min-width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    background: var(--azul);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 21px;
+    font-weight: bold;
+    z-index: 1;
+    border: 5px solid white;
+    box-shadow: 0 3px 12px rgba(37,99,235,0.2);
+}
+
+.generacion-contenido {
+    flex: 1;
+    background: #f7f9fc;
+    padding: 28px;
+    border: 1px solid var(--borde);
+    border-radius: 13px;
+    transition: 0.3s;
+}
+
+.generacion-contenido:hover {
+    transform: translateX(5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+}
+
+.generacion-contenido span {
+    color: var(--azul);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.generacion-contenido h3 {
+    color: var(--azul-oscuro);
+    font-size: 23px;
+    margin: 8px 0 12px;
+}
+
+.generacion-contenido p {
+    color: var(--gris);
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+.generacion-contenido ul {
+    padding-left: 20px;
+    color: var(--texto);
+}
+
+.generacion-contenido li {
+    margin-bottom: 7px;
+    font-size: 14px;
+}
+
+.actual .numero-generacion {
+    background: #0c9b83;
+}
+
+.actual .generacion-contenido {
+    background: #effcf8;
+    border-color: #b8e9d9;
+}
+
+/* CAMBIOS TECNOLOGICOS */
+
+.cambios {
+    padding: 75px 8%;
+    background: #f4f8ff;
+}
+
+.cambios-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.cambios-grid article {
+    background: white;
+    padding: 27px 22px;
+    border: 1px solid var(--borde);
+    border-radius: 13px;
+    box-shadow: 0 7px 20px rgba(0,0,0,0.04);
+    transition: 0.3s;
+}
+
+.cambios-grid article:hover {
+    transform: translateY(-5px);
+}
+
+.icono-cambio {
+    font-size: 35px;
+    color: var(--azul);
+    margin-bottom: 12px;
+}
+
+.cambios-grid h3 {
+    color: var(--azul-oscuro);
+    margin-bottom: 10px;
+}
+
+.cambios-grid p {
+    font-size: 14px;
+    color: var(--gris);
+}
+
+/* CONCLUSION */
+
+.conclusion-historia {
+    margin: 65px 10%;
+    padding: 40px;
+    background: #eaf3ff;
+    border-left: 5px solid var(--azul);
+    border-radius: 10px;
+}
+
+.conclusion-historia h2 {
+    color: var(--azul-oscuro);
+    margin-bottom: 15px;
+}
+
+.conclusion-historia p {
+    color: var(--gris);
+    text-align: justify;
+}
+
+/* BOTONES DE NAVEGACION */
+
+.navegacion-paginas {
+    padding: 15px 10% 70px;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.boton-secundario,
+.boton-siguiente {
+    display: inline-block;
+    padding: 13px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.boton-secundario {
+    background: #e8eef8;
+    color: var(--azul-oscuro);
+}
+
+.boton-siguiente {
+    background: var(--azul);
+    color: white;
+}
+
+.boton-secundario:hover,
+.boton-siguiente:hover {
+    transform: translateY(-3px);
+}
+
+/* ADAPTACION RESPONSIVE */
+
+@media screen and (max-width: 850px) {
+
+    .cambios-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .encabezado-pagina h1 {
+        font-size: 35px;
+    }
+
+}
+
+@media screen and (max-width: 600px) {
+
+    .encabezado-pagina {
+        padding: 55px 7%;
+    }
+
+    .encabezado-pagina h1 {
+        font-size: 30px;
+    }
+
+    .contenido-historia,
+    .generaciones {
+        padding: 50px 7%;
+    }
+
+    .generacion {
+        gap: 12px;
+    }
+
+    .numero-generacion {
+        min-width: 48px;
+        height: 48px;
+        font-size: 15px;
+    }
+
+    .linea-tiempo::before {
+        left: 22px;
+    }
+
+    .generacion-contenido {
+        padding: 18px;
+    }
+
+    .generacion-contenido h3 {
+        font-size: 19px;
+    }
+
+    .cambios-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .conclusion-historia {
+        margin: 40px 7%;
+        padding: 25px;
+    }
+
+    .navegacion-paginas {
+        padding: 10px 7% 50px;
+        flex-direction: column;
+    }
+
+    .navegacion-paginas a {
+        text-align: center;
+    }
+
+}
+
+/* CONTROL DEL TAMAÑO DE LAS IMAGENES */
+
+.galeria-historia {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    width: 100%;
+    max-width: 1100px;
+    margin: 35px auto;
+}
+
+.foto-historica {
+    width: 100%;
+    margin: 0;
+    overflow: hidden;
+    background: white;
+    border-radius: 14px;
+    border: 1px solid var(--borde);
+}
+
+.foto-historica img {
+    display: block;
+    width: 100%;
+    height: 280px;
+    max-width: 100%;
+    object-fit: contain;
+    background: #f1f5f9;
+}
+
+.foto-historica figcaption {
+    padding: 15px;
+    text-align: center;
+    font-size: 14px;
+    color: var(--gris);
+}
+
+@media (max-width: 650px) {
+    .galeria-historia {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ==================================
+   BANNER PRINCIPAL DE HISTORIA
+================================== */
+
+.banner-historia {
+    position: relative;
+    width: 100%;
+    height: 390px;
+    overflow: hidden;
+    background: #14243b;
+}
+
+.banner-imagen {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    top: 0;
+    left: 0;
+}
+
+.banner-capa {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 50px 10%;
+    background: linear-gradient(
+        90deg,
+        rgba(8, 24, 48, 0.92),
+        rgba(8, 24, 48, 0.65),
+        rgba(8, 24, 48, 0.12)
+    );
+    color: white;
+}
+
+.banner-etiqueta {
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    color: #9bc5ff;
+    margin-bottom: 15px;
+}
+
+.banner-capa h1 {
+    max-width: 700px;
+    font-size: 43px;
+    line-height: 1.2;
+    margin-bottom: 15px;
+    color: white;
+}
+
+.banner-capa p {
+    max-width: 650px;
+    font-size: 17px;
+    line-height: 1.7;
+    color: #e3eaf5;
+    margin-bottom: 25px;
+}
+
+.banner-boton {
+    display: inline-block;
+    padding: 13px 24px;
+    background: #ffffff;
+    color: #174b91;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.banner-boton:hover {
+    background: #dceaff;
+    transform: translateY(-3px);
+}
+
+/* ADAPTACION A CELULARES */
+
+@media screen and (max-width: 650px) {
+
+    .banner-historia {
+        height: 420px;
+    }
+
+    .banner-capa {
+        padding: 30px 7%;
+    }
+
+    .banner-capa h1 {
+        font-size: 30px;
+    }
+
+    .banner-capa p {
+        font-size: 15px;
+    }
+
+}
+
+/* FUENTES Y REFERENCIAS */
+
+.fuentes-historia {
+    margin: 50px 10%;
+    padding: 35px;
+    background: #ffffff;
+    border: 1px solid var(--borde);
+    border-radius: 14px;
+}
+
+.fuentes-historia h2,
+.fuentes-historia h3 {
+    color: var(--azul-oscuro);
+    margin-bottom: 15px;
+}
+
+.fuentes-historia p {
+    color: var(--gris);
+    margin-bottom: 15px;
+}
+
+.fuentes-historia ul {
+    padding-left: 25px;
+    margin-bottom: 25px;
+}
+
+.fuentes-historia li {
+    margin-bottom: 12px;
+}
+
+.fuentes-historia a {
+    color: var(--azul);
+    text-decoration: none;
+}
+
+.fuentes-historia a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+    .fuentes-historia {
+        margin: 35px 7%;
+        padding: 22px;
+    }
+}
+
+/* AJUSTE DE IMAGENES DE COMPONENTES */
+
+.generacion-contenido img.imagen-componente {
+    display: block;
+    width: 100%;
+    max-width: 320px;
+    height: 190px;
+    object-fit: contain;
+    margin: 15px auto;
+    padding: 8px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-sizing: border-box;
+}
+
+/* IMAGENES DE COMPONENTES INTERNOS */
+
+.imagen-componente {
+    display: block;
+    width: 100%;
+    max-width: 280px;
+    height: 170px;
+    object-fit: contain;
+    margin: 15px auto 20px;
+    border-radius: 12px;
+    background: #ffffff;
+    padding: 8px;
+}
+/* BANNER DE EVOLUCION */
+.portada .imagen-portada {
+    display: block;
+    width: 100%;
+    max-width: none;
+    height: 320px;
+    object-fit: cover;
+    margin: 25px 0;
+    border-radius: 15px;
+}
