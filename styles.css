@@ -1,0 +1,300 @@
+
+/* =====================================
+   PROYECTO: EVOLUCION DE LA COMPUTADORA
+   DISENO: LIGHT / MODERNO
+===================================== */
+
+/* COLORES PRINCIPALES */
+
+:root {
+    --azul: #2563eb;
+    --azul-oscuro: #17345c;
+    --celeste: #eaf3ff;
+    --blanco: #ffffff;
+    --fondo: #f7f9fc;
+    --texto: #26364f;
+    --gris: #64748b;
+    --borde: #dce5f1;
+}
+
+/* CONFIGURACION GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--fondo);
+    color: var(--texto);
+    line-height: 1.6;
+}
+
+/* =====================================
+   ENCABEZADO Y MENU DE NAVEGACION
+===================================== */
+
+header {
+    width: 100%;
+    min-height: 85px;
+    background-color: var(--blanco);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 7%;
+    border-bottom: 1px solid var(--borde);
+    box-shadow: 0 3px 15px rgba(0,0,0,0.04);
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    color: var(--azul);
+    letter-spacing: 2px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--texto);
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--azul);
+}
+
+/* =====================================
+   PORTADA PRINCIPAL
+===================================== */
+
+.portada {
+    min-height: 540px;
+    padding: 100px 10%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+
+    background:
+        radial-gradient(circle at 85% 30%,
+        #d8efff 0%,
+        transparent 35%),
+        linear-gradient(120deg, #ffffff, #edf4ff);
+}
+
+.subtitulo {
+    color: var(--azul);
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.portada h1 {
+    max-width: 850px;
+    font-size: 53px;
+    line-height: 1.15;
+    color: var(--azul-oscuro);
+    margin-bottom: 25px;
+}
+
+.portada h1 span {
+    color: var(--azul);
+}
+
+.portada p {
+    max-width: 650px;
+    font-size: 18px;
+    color: var(--gris);
+    margin-bottom: 25px;
+}
+
+/* BOTON PRINCIPAL */
+
+.boton {
+    display: inline-block;
+    padding: 14px 25px;
+    background-color: var(--azul);
+    color: var(--blanco);
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.boton:hover {
+    background-color: var(--azul-oscuro);
+    transform: translateY(-3px);
+}
+
+/* =====================================
+   SECCION DE CONTENIDO
+===================================== */
+
+.informacion {
+    padding: 75px 8%;
+    text-align: center;
+}
+
+.informacion h2 {
+    font-size: 32px;
+    color: var(--azul-oscuro);
+    margin-bottom: 40px;
+}
+
+/* TARJETAS */
+
+.tarjetas {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.tarjetas article {
+    background-color: var(--blanco);
+    padding: 30px 22px;
+    border: 1px solid var(--borde);
+    border-radius: 13px;
+    text-align: left;
+    box-shadow: 0 8px 25px rgba(20,50,90,0.05);
+    transition: 0.3s;
+}
+
+.tarjetas article:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 30px rgba(20,50,90,0.12);
+}
+
+.tarjetas h3 {
+    color: var(--azul-oscuro);
+    font-size: 19px;
+    margin-bottom: 15px;
+}
+
+.tarjetas p {
+    color: var(--gris);
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.tarjetas a {
+    color: var(--azul);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.tarjetas a:hover {
+    text-decoration: underline;
+}
+
+/* =====================================
+   DATOS DEL ESTUDIANTE
+===================================== */
+
+.datos {
+    margin: 30px 8% 75px;
+    padding: 35px;
+    background-color: var(--celeste);
+    border-radius: 15px;
+}
+
+.datos h2 {
+    color: var(--azul-oscuro);
+    margin-bottom: 20px;
+}
+
+.datos p {
+    margin: 10px 0;
+    color: var(--texto);
+}
+
+/* =====================================
+   PIE DE PAGINA
+===================================== */
+
+footer {
+    background-color: var(--azul-oscuro);
+    color: var(--blanco);
+    text-align: center;
+    padding: 30px 15px;
+}
+
+footer p {
+    margin: 5px;
+    font-size: 14px;
+}
+
+/* =====================================
+   ADAPTACION PARA CELULARES Y TABLETS
+===================================== */
+
+@media screen and (max-width: 1000px) {
+
+    header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .tarjetas {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .portada h1 {
+        font-size: 42px;
+    }
+}
+
+@media screen and (max-width: 600px) {
+
+    nav {
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .portada {
+        padding: 70px 7%;
+        min-height: 450px;
+    }
+
+    .portada h1 {
+        font-size: 34px;
+    }
+
+    .portada p {
+        font-size: 16px;
+    }
+
+    .tarjetas {
+        grid-template-columns: 1fr;
+    }
+
+    .informacion {
+        padding: 50px 7%;
+    }
+
+    .datos {
+        margin: 20px 7% 50px;
+        padding: 25px;
+    }
+}
