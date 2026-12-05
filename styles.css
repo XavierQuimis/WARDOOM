@@ -52,12 +52,22 @@ header {
     box-shadow: 0 3px 15px rgba(0,0,0,0.04);
 }
 
+
 .logo {
-    font-size: 23px;
-    font-weight: bold;
-    color: var(--azul);
-    letter-spacing: 2px;
+    font-size: 27px;
+    font-weight: 900;
+    color: #1688e8;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    text-shadow: 0 0 12px rgba(22, 136, 232, 0.35);
+    transition: 0.3s ease;
 }
+
+.logo:hover {
+    color: #42b5ff;
+    text-shadow: 0 0 18px rgba(66, 181, 255, 0.7);
+}
+
 
 nav {
     display: flex;
