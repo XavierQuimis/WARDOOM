@@ -81,6 +81,10 @@ nav a:hover {
    PORTADA PRINCIPAL - BANNER
 ===================================== */
 
+/* =====================================
+   PORTADA PRINCIPAL - BANNER
+===================================== */
+
 .portada {
     min-height: 390px;
     padding: 80px 10%;
@@ -100,10 +104,13 @@ nav a:hover {
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-
     color: #ffffff;
 }
 
+.portada h1,
+.portada p {
+    color: #ffffff;
+}
 .portada h1,
 .portada p {
     color: #ffffff;
